@@ -1,36 +1,17 @@
-import Banner from './components/Banner/index';
-import Aboutus from './components/Aboutus/index';
-import Dedicated from './components/Dedicated/index';
-import Digital from './components/Digital/index';
-import Beliefs from './components/Beliefs/index';
-import Wework from './components/Wework/index';
-import Ourteam from './components/Ourteam/index';
-import Featured from './components/Featured/index';
-import Manage from './components/Manage/index';
-import FAQ from './components/FAQ/index';
-import Testimonials from './components/Testimonials/index';
-import Articles from './components/Articles/index';
-import Joinus from './components/Joinus/index';
-import Insta from './components/Insta/index';
+import { HeroSection } from "./components/home/hero-section"
+import { AboutSection } from "./components/home/about-section"
+import { CoursesSection } from "./components/home/courses-section"
+import { EventsSection } from "./components/home/events-section"
+import { ContactSection } from "./components/home/contact-section"
 
-
-export default function Home() {
+export default function HomePage() {
   return (
-    <main>
-      <Banner />
-      <Aboutus />
-      <Dedicated />
-      <Digital />
-      <Beliefs />
-      <Wework />
-      <Ourteam />
-      {/* <Featured /> */}
-      <Manage />
-      <FAQ />
-      <Testimonials />
-      <Articles />
-      <Joinus />
-      <Insta />
-    </main>
+    <div className="min-h-screen">
+      <HeroSection />
+      <AboutSection />
+      <CoursesSection />
+      <EventsSection />
+      <ContactSection />
+    </div>
   )
 }

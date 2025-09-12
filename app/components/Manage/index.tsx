@@ -94,7 +94,7 @@ const Manage = () => {
     const filteredData = names.filter(items => items.category === selectedCategory);
 
     return (
-        <div id="services-section">
+        <div id="courses-section">
             <div className='mx-auto max-w-7xl sm:py-20 lg:px-8 my-16'>
                 <h3 className='text-center text-4xl sm:text-65xl font-black'>Manage All Your Social Media <br /> Profiles From One Place.</h3>
 
