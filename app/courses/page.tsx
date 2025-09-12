@@ -26,7 +26,7 @@ const courses: Course[] = [
     title: "Pilates Débutant",
     description: "Découvrez les bases du Pilates dans une atmosphère bienveillante et progressive.",
     level: "Débutant",
-    image: "../../public/peaceful-pilates-beginner-class-with-mats.jpg",
+    image: "/course1.jpg",
     fullDescription:
       "Ce cours est parfait pour ceux qui découvrent le Pilates. Nous nous concentrons sur les mouvements fondamentaux, la respiration et l'alignement corporel. Chaque séance est conçue pour renforcer votre centre et améliorer votre flexibilité en douceur.",
     schedule: [
@@ -34,7 +34,7 @@ const courses: Course[] = [
       { day: "Mercredi", time: "10:00", duration: "60 min" },
       { day: "Vendredi", time: "19:00", duration: "60 min" },
     ],
-    instructor: "Marie Dubois",
+    instructor: "_",
     price: "25DT",
   },
   {
@@ -42,7 +42,7 @@ const courses: Course[] = [
     title: "Pilates Intermédiaire",
     description: "Approfondissez votre pratique avec des mouvements plus complexes et dynamiques.",
     level: "Intermédiaire",
-    image: "../../public/dynamic-pilates-intermediate-class-with-equipment.jpg",
+    image: "/course2.jpg",
     fullDescription:
       "Pour ceux qui maîtrisent les bases, ce cours propose des défis plus avancés. Nous intégrons des accessoires comme les ballons et les élastiques pour intensifier les exercices et développer force et coordination.",
     schedule: [
@@ -50,7 +50,7 @@ const courses: Course[] = [
       { day: "Jeudi", time: "12:00", duration: "75 min" },
       { day: "Samedi", time: "09:00", duration: "75 min" },
     ],
-    instructor: "Sophie Martin",
+    instructor: "_",
     price: "30DT",
   },
   {
@@ -58,7 +58,7 @@ const courses: Course[] = [
     title: "Pilates Avancé",
     description: "Maîtrisez les techniques avancées pour une pratique complète et exigeante.",
     level: "Avancé",
-    image: "../../public/advanced-pilates-class-with-reformer-equipment.jpg",
+    image: "/course3.jpg",
     fullDescription:
       "Ce cours s'adresse aux pratiquants expérimentés. Nous explorons les mouvements les plus complexes du répertoire Pilates, incluant les transitions fluides et les séquences avancées sur machines.",
     schedule: [
@@ -66,7 +66,7 @@ const courses: Course[] = [
       { day: "Jeudi", time: "19:00", duration: "90 min" },
       { day: "Dimanche", time: "10:00", duration: "90 min" },
     ],
-    instructor: "Claire Rousseau",
+    instructor: "_",
     price: "35DT",
   },
   {
@@ -74,7 +74,7 @@ const courses: Course[] = [
     title: "Pilates Prénatal",
     description: "Un cours spécialement adapté aux futures mamans pour rester en forme en toute sécurité.",
     level: "Tous niveaux",
-    image: "../../public/prenatal-pilates-class-with-pregnant-women.jpg",
+    image: "/course4.jpg",
     fullDescription:
       "Conçu spécifiquement pour les femmes enceintes, ce cours aide à maintenir la forme physique, soulager les tensions et préparer le corps à l'accouchement. Tous les exercices sont adaptés selon le trimestre de grossesse.",
     schedule: [
@@ -82,7 +82,7 @@ const courses: Course[] = [
       { day: "Mercredi", time: "16:00", duration: "60 min" },
       { day: "Vendredi", time: "11:00", duration: "60 min" },
     ],
-    instructor: "Anne Leroy",
+    instructor: "_",
     price: "28DT",
   },
   {
@@ -90,7 +90,7 @@ const courses: Course[] = [
     title: "Pilates Seniors",
     description: "Une pratique douce et adaptée pour maintenir mobilité et équilibre.",
     level: "Débutant",
-    image: "../../public/gentle-pilates-class-for-seniors-with-chairs.jpg",
+    image: "/course5.jpg",
     fullDescription:
       "Ce cours est spécialement conçu pour les seniors souhaitant maintenir leur forme physique. L'accent est mis sur la mobilité articulaire, l'équilibre et le renforcement musculaire en douceur, avec des adaptations selon les besoins individuels.",
     schedule: [
@@ -98,7 +98,7 @@ const courses: Course[] = [
       { day: "Mercredi", time: "14:00", duration: "45 min" },
       { day: "Vendredi", time: "10:00", duration: "45 min" },
     ],
-    instructor: "Isabelle Moreau",
+    instructor: "_",
     price: "20DT",
   },
   {
@@ -106,7 +106,7 @@ const courses: Course[] = [
     title: "Pilates Thérapeutique",
     description: "Une approche thérapeutique pour soulager les douleurs et améliorer la posture.",
     level: "Tous niveaux",
-    image: "../../public/therapeutic-pilates-rehabilitation-class.jpg",
+    image: "/course6.jpg",
     fullDescription:
       "Ce cours combine les principes du Pilates avec une approche thérapeutique. Idéal pour ceux qui souffrent de douleurs chroniques, de problèmes de dos ou qui se remettent d'une blessure. Chaque séance est personnalisée selon les besoins.",
     schedule: [
@@ -114,7 +114,7 @@ const courses: Course[] = [
       { day: "Jeudi", time: "14:00", duration: "60 min" },
       { day: "Samedi", time: "11:00", duration: "60 min" },
     ],
-    instructor: "Dr. Philippe Durand",
+    instructor: "_",
     price: "40DT",
   },
 ]
@@ -177,14 +177,14 @@ export default function CoursesPage() {
           <div
             className="absolute inset-0 bg-cover bg-center bg-no-repeat will-change-transform"
             style={{
-              backgroundImage: "url('/peaceful-pilates-beginner-class-with-mats.jpg')",
+              backgroundImage: "url('/heo.jpg')",
               transform: `translate3d(0, ${scrollY * 0.5}px, 0) scale(1.1)`,
             }}
           />
           <div className="absolute inset-0 bg-black/60" />
           <div className="relative z-10 text-center text-white px-4 max-w-4xl mx-auto">
             <h1
-              className="text-6xl md:text-8xl font-semibold mb-8 font-[family-name:var(--font-montserrat)] tracking-tight will-change-transform"
+              className="text-4xl md:text-6xl font-semibold mb-8 font-[family-name:var(--font-montserrat)] tracking-tight will-change-transform"
               style={{
                 transform: `translate3d(0, ${scrollY * -0.2}px, 0)`,
                 textShadow: "0 4px 20px rgba(0,0,0,0.8), 0 2px 10px rgba(0,0,0,0.6)",
@@ -215,7 +215,7 @@ export default function CoursesPage() {
         <div className="py-24 px-4">
           <div className="max-w-4xl mx-auto text-center">
             <h2
-              className="text-5xl md:text-7xl font-semibold text-[#9181BC] mb-8 font-[family-name:var(--font-montserrat)] tracking-tight will-change-transform"
+              className="text-5xl md:text-5xl font-semibold text-[#9181BC] mb-8 font-[family-name:var(--font-montserrat)] tracking-tight will-change-transform"
               style={{ transform: `translate3d(0, ${scrollY * 0.1}px, 0)` }}
             >
               Nos Cours
@@ -337,11 +337,9 @@ export default function CoursesPage() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <button className="bg-[#9181BC] text-white px-10 py-4 rounded-full font-medium hover:bg-[#9181BC]/90 transition-all duration-300 font-[family-name:var(--font-montserrat)] text-lg shadow-lg hover:shadow-xl transform hover:scale-105">
-                Cours d&apos;essai gratuit
+                 Nous contacter
               </button>
-              <button className="border-2 border-[#9181BC] text-[#9181BC] px-10 py-4 rounded-full font-medium hover:bg-[#9181BC]/10 transition-all duration-300 font-[family-name:var(--font-montserrat)] text-lg">
-                Nous contacter
-              </button>
+              
             </div>
           </div>
         </div>

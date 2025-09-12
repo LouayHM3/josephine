@@ -35,8 +35,8 @@ export function ContactSection() {
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-semibold text-gray-900 mb-6">Contactez-nous</h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto text-balance">
-            Prêt à commencer votre parcours Pilates ? Contactez-nous pour plus d&apos;informations ou pour réserver votre
-            cours d&apos;essai gratuit.
+            Prêt à commencer votre parcours Pilates ? Contactez-nous pour obtenir plus d&apos;informations ou pour réserver votre
+            cours
           </p>
         </div>
 

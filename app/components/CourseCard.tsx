@@ -191,18 +191,6 @@ export default function CourseCard({ course, isExpanded, onClick, cardIndex, tot
                 </div>
               </div>
 
-              <div className="flex gap-3 pt-6 border-t border-[#9181BC]/20">
-                <Button
-                  onClick={onClick}
-                  variant="outline"
-                  className="flex-1 border-[#9181BC] text-[#9181BC] hover:bg-[#9181BC]/10 font-bold font-[family-name:var(--font-montserrat)] py-3 rounded-xl bg-transparent transition-all duration-300"
-                >
-                  Fermer
-                </Button>
-                <Button className="flex-1 bg-gradient-to-r from-[#9181BC] to-[#7a6ba8] hover:from-[#7a6ba8] hover:to-[#6b5b96] text-white font-bold font-[family-name:var(--font-montserrat)] py-3 rounded-xl transition-all duration-300 shadow-lg hover:shadow-xl transform hover:scale-105">
-                  Réserver maintenant
-                </Button>
-              </div>
             </div>
           </div>
         </div>

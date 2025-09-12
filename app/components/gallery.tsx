@@ -2,14 +2,14 @@
 import { useEffect, useState } from "react"
 
 const galleryImages = [
-  "../../public/peaceful-pilates-beginner-class-with-mats.jpg",
-  "../../public/dynamic-pilates-intermediate-class-with-equipment.jpg",
-  "../../public/advanced-pilates-class-with-reformer-equipment.jpg",
-  "../../public/prenatal-pilates-class-with-pregnant-women.jpg",
-  "../../public/gentle-pilates-class-for-seniors-with-chairs.jpg",
-  "../../public/therapeutic-pilates-rehabilitation-class.jpg",
-  "../../public/peaceful-pilates-beginner-class-with-mats.jpg",
-  "../../public/dynamic-pilates-intermediate-class-with-equipment.jpg",
+  "/gal1.jpg",
+  "/gal2.jpg",
+  "/gal3.jpg",
+  "/gal3.jpg",
+  "/gal4.jpg",
+  "/gal5.jpg",
+  "/gal6.jpg",
+  
 ]
 
 export default function Gallery() {

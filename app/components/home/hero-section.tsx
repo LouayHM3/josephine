@@ -27,14 +27,7 @@ export function HeroSection() {
           <Button asChild size="lg" className="bg-[#9181BC] hover:bg-[#7a6ba8] text-white px-8 py-3 text-lg">
             <Link href="/courses">Découvrir nos cours</Link>
           </Button>
-          <Button
-            asChild
-            variant="outline"
-            size="lg"
-            className="border-white text-white hover:bg-white hover:text-gray-900 px-8 py-3 text-lg bg-transparent"
-          >
-            <Link href="/contact">Réserver un essai</Link>
-          </Button>
+          
         </div>
       </div>
 

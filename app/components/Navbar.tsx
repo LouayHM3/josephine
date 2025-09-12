@@ -27,7 +27,7 @@ export function Navigation() {
             <img
             src="/LOGO_Josephine_pilates.png"
             alt="Josephine Pilates Academy Logo"
-            className="w-18 h-18 object-contain"
+            className="w-22 h-22 object-contain"
           />
             <span className="font-semibold text-2xl text-gray-900">Josephine Pilates Academy </span>
           </Link>
@@ -45,7 +45,7 @@ export function Navigation() {
                 {item.name}
               </Link>
             ))}
-            <Button className="bg-[#9181BC] hover:bg-[#7a6ba8] text-white text-lg px-6 py-3">Réserver un cours</Button>
+            
           </div>
 
           {/* Mobile menu button */}
@@ -72,9 +72,7 @@ export function Navigation() {
                   {item.name}
                 </Link>
               ))}
-              <div className="px-3 py-2">
-                <Button className="w-full bg-[#9181BC] hover:bg-[#7a6ba8] text-white">Réserver un cours</Button>
-              </div>
+              
             </div>
           </div>
         )}
