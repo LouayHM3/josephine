@@ -8,7 +8,7 @@ export function HeroSection() {
       <div
         className="absolute inset-0 bg-cover bg-center bg-no-repeat"
         style={{
-          backgroundImage: "url(/peaceful-pilates-beginner-class-with-mats.jpg)",
+          backgroundImage: "url(/homehero.jpg)",
         }}
       >
         <div className="absolute inset-0 bg-black/40"></div>

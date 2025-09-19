@@ -23,13 +23,9 @@ export function ContactInfo() {
             <div>
               <h4 className="font-semibold text-card-foreground font-sans">Adresse</h4>
               <p className="text-muted-foreground font-sans">
-                123 Rue du Bien-être
-                <br />
-                Paris, 75001
+               Ennasr 2, Ariana 
               </p>
-              <p className="text-sm text-muted-foreground mt-1 font-sans">
-                Métro : Châtelet-Les Halles (1, 4, 7, 11, 14, A, B, D)
-              </p>
+              
             </div>
           </div>
 
@@ -39,7 +35,7 @@ export function ContactInfo() {
             </div>
             <div>
               <h4 className="font-semibold text-card-foreground font-sans">Téléphone</h4>
-              <p className="text-muted-foreground font-sans">01 42 36 58 97</p>
+              <p className="text-muted-foreground font-sans">+216 99 923 222</p>
               <p className="text-sm text-muted-foreground font-sans">Lun-Ven : 9h-19h | Sam : 9h-17h</p>
             </div>
           </div>
@@ -50,7 +46,7 @@ export function ContactInfo() {
             </div>
             <div>
               <h4 className="font-semibold text-card-foreground font-sans">Email</h4>
-              <p className="text-muted-foreground font-sans">bonjour@studiopilates.fr</p>
+              <p className="text-muted-foreground font-sans">Josophinepilates@gmail.com</p>
               <p className="text-sm text-muted-foreground font-sans">Réponse sous 24 heures</p>
             </div>
           </div>

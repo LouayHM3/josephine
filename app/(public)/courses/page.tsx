@@ -173,7 +173,7 @@ export default function CoursesPage() {
       </div>
 
       <div className="relative z-10">
-        <div className="relative h-[70vh] flex items-center justify-center overflow-hidden">
+        <div className="relative h-[80vh] flex items-center justify-center overflow-hidden">
           <div
             className="absolute inset-0 bg-cover bg-center bg-no-repeat will-change-transform"
             style={{

@@ -5,21 +5,21 @@ const courses = [
   {
     title: "Pilates Débutant",
     description: "Parfait pour découvrir les bases du Pilates en douceur",
-    image: "/peaceful-pilates-beginner-class-with-mats.jpg",
+    image: "/course1.jpg",
     level: "Débutant",
     duration: "60 min",
   },
   {
     title: "Pilates Intermédiaire",
     description: "Approfondissez votre pratique avec des mouvements plus complexes",
-    image: "/dynamic-pilates-intermediate-class-with-equipment.jpg",
+    image: "/course2.jpg",
     level: "Intermédiaire",
     duration: "75 min",
   },
   {
     title: "Pilates Avancé",
     description: "Défiez-vous avec des séquences avancées et du matériel spécialisé",
-    image: "/advanced-pilates-class-with-reformer-equipment.jpg",
+    image: "/course3.jpg",
     level: "Avancé",
     duration: "90 min",
   },
@@ -30,7 +30,7 @@ export function CoursesSection() {
     <section className="py-20 bg-[#F3E7DA]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-semibold text-gray-900 mb-6">Nos cours populaires</h2>
+          <h2 className="text-4xl md:text-5xl font-semibold text-[#9181BC] mb-6">Nos cours populaires</h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto text-balance">
             Découvrez notre sélection de cours adaptés à tous les niveaux, du débutant au pratiquant confirmé.
           </p>

@@ -1,6 +1,7 @@
+import { useState, useEffect } from "react"
 export function HeroSection() {
     return (
-      <section className="relative h-[50vh] flex items-center justify-center overflow-hidden">
+      <section className="relative h-[80vh] flex items-center justify-center overflow-hidden">
         {/* Background Image */}
         <div
           className="absolute inset-0 bg-cover bg-center bg-no-repeat"
@@ -17,6 +18,7 @@ export function HeroSection() {
             style={{
                 
                  textShadow: "0 4px 20px rgba(0,0,0,0.8), 0 2px 10px rgba(0,0,0,0.6)",
+                 
             }}
           >
             Événements & Ateliers

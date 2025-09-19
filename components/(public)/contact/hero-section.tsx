@@ -1,11 +1,12 @@
+import { useState, useEffect } from "react"
 export function HeroSection() {
   return (
-    <section className="relative h-[50vh] flex items-center justify-center overflow-hidden bg-card">
+    <section className="relative h-[80vh] flex items-center justify-center overflow-hidden bg-card">
       {/* Background Image */}
       <div
         className="absolute inset-0 bg-cover bg-center bg-no-repeat"
         style={{
-          backgroundImage: "url(/peaceful-pilates-beginner-class-with-mats.jpg)",
+          backgroundImage: "url(/contacthero.jpg)",
         }}
       >
         <div className="absolute inset-0 bg-black/50"></div>
@@ -17,6 +18,7 @@ export function HeroSection() {
             style={{
                 
                  textShadow: "0 4px 20px rgba(0,0,0,0.8), 0 2px 10px rgba(0,0,0,0.6)",
+                 
             }}>Contactez-nous</h1>
         <p className="text-lg md:text-2xl font-light max-w-3xl mx-auto leading-relaxed font-[family-name:var(--font-montserrat)] will-change-transform">
           Nous sommes là pour vous accompagner dans votre parcours bien-être !

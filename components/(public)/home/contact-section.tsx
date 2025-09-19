@@ -33,7 +33,7 @@ export function ContactSection() {
     <section className="py-20 bg-[#F3E7DA]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-semibold text-gray-900 mb-6">Contactez-nous</h2>
+          <h2 className="text-4xl md:text-5xl font-semibold text-[#9181BC] mb-6">Contactez-nous</h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto text-balance">
             Prêt à commencer votre parcours Pilates ? Contactez-nous pour obtenir plus d&apos;informations ou pour réserver votre
             cours
@@ -51,9 +51,8 @@ export function ContactSection() {
                   <div>
                     <h4 className="font-medium text-gray-900">Adresse</h4>
                     <p className="text-gray-600">
-                      123 Rue de la Paix
-                      <br />
-                      75001 Paris, France
+                      Ennasr 2, Ariana 
+                     
                     </p>
                   </div>
                 </div>
@@ -61,14 +60,14 @@ export function ContactSection() {
                   <Phone className="h-6 w-6 text-[#9181BC] mt-1 flex-shrink-0" />
                   <div>
                     <h4 className="font-medium text-gray-900">Téléphone</h4>
-                    <p className="text-gray-600">+33 1 23 45 67 89</p>
+                    <p className="text-gray-600">+216 99 923 222</p>
                   </div>
                 </div>
                 <div className="flex items-start space-x-4">
                   <Mail className="h-6 w-6 text-[#9181BC] mt-1 flex-shrink-0" />
                   <div>
                     <h4 className="font-medium text-gray-900">Email</h4>
-                    <p className="text-gray-600">contact@pilatesstudio.fr</p>
+                    <p className="text-gray-600">Josophinepilates@gmail.com</p>
                   </div>
                 </div>
               </div>
@@ -109,7 +108,7 @@ export function ContactSection() {
                     required
                     value={formData.name}
                     onChange={handleChange}
-                    className="w-full"
+                    className="w-full border border-gray-300 focus:border-[#9181BC] focus:ring-2 focus:ring-[#9181BC]/20 bg-white"
                   />
                 </div>
                 <div>
@@ -122,7 +121,7 @@ export function ContactSection() {
                     type="tel"
                     value={formData.phone}
                     onChange={handleChange}
-                    className="w-full"
+                    className="w-full border border-gray-300 focus:border-[#9181BC] focus:ring-2 focus:ring-[#9181BC]/20 bg-white"
                   />
                 </div>
               </div>
@@ -137,7 +136,7 @@ export function ContactSection() {
                   required
                   value={formData.email}
                   onChange={handleChange}
-                  className="w-full"
+                  className="w-full border border-gray-300 focus:border-[#9181BC] focus:ring-2 focus:ring-[#9181BC]/20 bg-white"
                 />
               </div>
               <div>
@@ -151,7 +150,7 @@ export function ContactSection() {
                   required
                   value={formData.message}
                   onChange={handleChange}
-                  className="w-full"
+                  className="w-full border border-gray-300 focus:border-[#9181BC] focus:ring-2 focus:ring-[#9181BC]/20 bg-white"
                   placeholder="Parlez-nous de vos objectifs et de votre expérience avec le Pilates..."
                 />
               </div>

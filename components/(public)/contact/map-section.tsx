@@ -7,7 +7,7 @@ export function MapSection() {
     <section className="py-20 bg-background">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
-          <h2 className="text-4xl font-black text-foreground mb-6 font-sans">Nous Trouver</h2>
+          <h2 className="text-4xl font-bold text-[#9181BC] mb-4">Nous Trouver</h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto font-sans">
             Notre studio est idéalement situé au cœur de la ville, facilement accessible en métro, bus ou voiture.
           </p>

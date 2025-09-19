@@ -9,7 +9,7 @@ const events = [
     time: "14h00 - 16h00",
     location: "Studio Principal",
     description: "Combinez Pilates et méditation pour une relaxation profonde",
-    image: "/gentle-pilates-class-for-seniors-with-chairs.jpg",
+    image: "/evnt1.jpg",
   },
   {
     title: "Masterclass Pilates Avancé",
@@ -17,16 +17,16 @@ const events = [
     time: "10h00 - 12h00",
     location: "Studio Principal",
     description: "Perfectionnez votre technique avec notre instructeur expert",
-    image: "/advanced-pilates-class-with-reformer-equipment.jpg",
+    image: "/evnt2.jpg",
   },
 ]
 
 export function EventsSection() {
   return (
-    <section className="py-20 bg-white">
+    <section className="py-20 bg-[#F3E7DA]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-semibold text-gray-900 mb-6">Événements à venir</h2>
+          <h2 className="text-4xl md:text-5xl font-semibold text-[#9181BC] mb-6">Événements à venir</h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto text-balance">
             Participez à nos ateliers spéciaux et masterclass pour enrichir votre pratique du Pilates.
           </p>

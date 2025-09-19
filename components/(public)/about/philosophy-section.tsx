@@ -5,7 +5,7 @@ export function PhilosophySection() {
     <section className="py-20 bg-[#F3E7DA]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-semibold text-gray-900 mb-6">Notre philosophie</h2>
+          <h2 className="text-4xl md:text-5xl font-semibold text-[#9181BC] mb-6">Notre philosophie</h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto text-balance">
             Le Pilates selon Joseph Pilates : "En 10 séances, vous sentirez la différence. En 20 séances, vous verrez la
             différence. En 30 séances, vous aurez un corps totalement nouveau."

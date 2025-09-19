@@ -107,7 +107,7 @@ export function ContactForm() {
               value={formData.email}
               onChange={handleChange}
               className="w-full font-sans"
-              placeholder="votre@email.fr"
+              placeholder="votre@email"
             />
           </div>
           <div>
@@ -121,7 +121,7 @@ export function ContactForm() {
               value={formData.phone}
               onChange={handleChange}
               className="w-full font-sans"
-              placeholder="01 42 36 58 97"
+              placeholder="01 423 658"
             />
           </div>
         </div>
@@ -216,7 +216,7 @@ export function ContactForm() {
       <div className="mt-8 p-4 bg-muted rounded-lg">
         <p className="text-sm text-muted-foreground text-center font-sans">
           <strong>Délai de Réponse :</strong> Nous nous engageons à répondre sous 24 heures en semaine. Pour une
-          assistance immédiate, n'hésitez pas à nous appeler au 01 42 36 58 97.
+          assistance immédiate, n'hésitez pas à nous appeler au +216 99 923 222.
         </p>
       </div>
     </div>
