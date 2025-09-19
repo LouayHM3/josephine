@@ -4,80 +4,80 @@
 @custom-variant dark (&:is(.dark *));
 
 :root {
-  /* Updated color tokens to match Pilates studio brand colors */
-  --background: #f3e7da; /* Cream background */
-  --foreground: #1f2937; /* Dark Gray for text */
-  --card: #ffffff; /* White for course cards */
-  --card-foreground: #9181bc; /* Purple for card titles */
-  --popover: #ffffff; /* White for popover details */
-  --popover-foreground: #1f2937; /* Dark Gray for popover text */
-  --primary: #9181bc; /* Purple for primary buttons */
-  --primary-foreground: #ffffff; /* White text on primary buttons */
-  --secondary: #6b4f8a; /* Deep Purple for accents */
-  --secondary-foreground: #ffffff; /* White text on secondary buttons */
-  --muted: #f8fafc; /* Light Gray for muted text */
-  --muted-foreground: #1f2937; /* Dark Gray for muted text */
-  --accent: #ec4899; /* Optional accent color for highlights */
-  --accent-foreground: #ffffff; /* White text on accent elements */
-  --destructive: #be123c; /* Red for any destructive actions */
-  --destructive-foreground: #ffffff; /* White text on destructive actions */
-  --border: #d1d5db; /* Light Gray for borders */
-  --input: #ffffff; /* White for input fields */
-  --ring: #6366f1; /* Blue for focus rings */
-  --chart-1: #9181bc; /* For charts if needed */
-  --chart-2: #f3e7da; /* For charts if needed */
-  --chart-3: #6b4f8a; /* For charts if needed */
-  --chart-4: #f8fafc; /* For charts if needed */
-  --chart-5: #ec4899; /* For charts if needed */
-  --radius: 0.5rem; /* Rounded corners */
-  --sidebar: #ffffff; /* White for sidebar */
-  --sidebar-foreground: #1f2937; /* Dark Gray for sidebar text */
-  --sidebar-primary: #9181bc; /* Purple for sidebar highlights */
-  --sidebar-primary-foreground: #ffffff; /* White text on sidebar primary */
-  --sidebar-accent: #6b4f8a; /* Deep Purple for sidebar accent */
-  --sidebar-accent-foreground: #ffffff; /* White text on sidebar accent */
-  --sidebar-border: #d1d5db; /* Light Gray for sidebar borders */
-  --sidebar-ring: #6366f1; /* Blue for sidebar focus rings */
+  /* Restored original color scheme with purple and cream */
+  --background: #ffffff;
+  --foreground: #374151;
+  --card: #f3e7da;
+  --card-foreground: #9181bc;
+  --popover: #ffffff;
+  --popover-foreground: #374151;
+  --primary: #9181bc;
+  --primary-foreground: #ffffff;
+  --secondary: #f3e7da;
+  --secondary-foreground: #9181bc;
+  --muted: #f9fafb;
+  --muted-foreground: #6b7280;
+  --accent: #9181bc;
+  --accent-foreground: #ffffff;
+  --destructive: #dc2626;
+  --destructive-foreground: #ffffff;
+  --border: #e5e7eb;
+  --input: #ffffff;
+  --ring: rgba(145, 129, 188, 0.2);
+  --chart-1: #9181bc;
+  --chart-2: #f3e7da;
+  --chart-3: #6b7280;
+  --chart-4: #a78bfa;
+  --chart-5: #f3f4f6;
+  --radius: 0.5rem;
+  --sidebar: #f3e7da;
+  --sidebar-foreground: #9181bc;
+  --sidebar-primary: #ffffff;
+  --sidebar-primary-foreground: #374151;
+  --sidebar-accent: #9181bc;
+  --sidebar-accent-foreground: #ffffff;
+  --sidebar-border: #e5e7eb;
+  --sidebar-ring: rgba(145, 129, 188, 0.2);
 }
 
 .dark {
   --background: #1f2937;
-  --foreground: #f3e7da;
+  --foreground: #f9fafb;
   --card: #374151;
-  --card-foreground: #f3e7da;
+  --card-foreground: #f9fafb;
   --popover: #374151;
-  --popover-foreground: #f3e7da;
+  --popover-foreground: #f9fafb;
   --primary: #9181bc;
   --primary-foreground: #ffffff;
-  --secondary: #6b4f8a;
-  --secondary-foreground: #ffffff;
+  --secondary: #4b5563;
+  --secondary-foreground: #f9fafb;
   --muted: #4b5563;
   --muted-foreground: #d1d5db;
-  --accent: #ec4899;
+  --accent: #9181bc;
   --accent-foreground: #ffffff;
-  --destructive: #be123c;
+  --destructive: #dc2626;
   --destructive-foreground: #ffffff;
   --border: #4b5563;
   --input: #374151;
-  --ring: #6366f1;
+  --ring: rgba(145, 129, 188, 0.2);
   --chart-1: #9181bc;
   --chart-2: #f3e7da;
-  --chart-3: #6b4f8a;
-  --chart-4: #f8fafc;
-  --chart-5: #ec4899;
+  --chart-3: #6b7280;
+  --chart-4: #a78bfa;
+  --chart-5: #f3f4f6;
   --sidebar: #1f2937;
-  --sidebar-foreground: #f3e7da;
+  --sidebar-foreground: #f9fafb;
   --sidebar-primary: #9181bc;
   --sidebar-primary-foreground: #ffffff;
-  --sidebar-accent: #6b4f8a;
+  --sidebar-accent: #9181bc;
   --sidebar-accent-foreground: #ffffff;
   --sidebar-border: #4b5563;
-  --sidebar-ring: #6366f1;
+  --sidebar-ring: rgba(145, 129, 188, 0.2);
 }
 
 @theme inline {
-  /* Updated font configuration to use Montserrat */
-  --font-sans: "Montserrat", var(--font-geist-sans);
+  /* Restored original font configuration */
+  --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
   --color-background: var(--background);
   --color-foreground: var(--foreground);

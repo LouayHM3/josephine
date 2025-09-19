@@ -8,8 +8,9 @@ export default function HomePage() {
   return (
     <div className="min-h-screen">
       <HeroSection />
-      <AboutSection />
+   
       <CoursesSection />
+      <AboutSection />
       <EventsSection />
       <ContactSection />
     </div>
