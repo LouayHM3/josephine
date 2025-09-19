@@ -1,7 +1,7 @@
 "use client"
 import { ChevronDown, Clock, User, Euro, Star, Calendar } from "lucide-react"
-import { Card, CardContent } from "@/components/ui/card"
-import { Button } from "@/components/ui/button"
+import { Card, CardContent } from "./ui/card"
+import { Button } from "./ui/button"
 
 interface Course {
   id: number

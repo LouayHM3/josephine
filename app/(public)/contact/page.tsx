@@ -1,7 +1,7 @@
-import { HeroSection } from "../components/contact/hero-section"
-import { ContactForm } from "../components/contact/contact-form"
-import { ContactInfo } from "../components/contact/contact-info"
-import { MapSection } from "../components/contact/map-section"
+import { HeroSection } from "../../../components/(public)/contact/hero-section"
+import { ContactForm } from "../../../components/(public)/contact/contact-form"
+import { ContactInfo } from "../../../components/(public)/contact/contact-info"
+import { MapSection } from "../../../components/(public)/contact/map-section"
 
 export default function ContactPage() {
   return (

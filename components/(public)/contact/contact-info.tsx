@@ -1,5 +1,5 @@
 import { MapPin, Phone, Mail, Clock, Calendar, Users } from "lucide-react"
-import { Button } from "@/components/ui/button"
+import { Button } from "../ui/button"
 
 export function ContactInfo() {
   return (

@@ -1,8 +1,8 @@
 "use client"
 
 import { useState, useEffect } from "react"
-import CourseCard from "../components/CourseCard"
-import Gallery from "../components/gallery"
+import CourseCard from "../../../components/(public)/CourseCard"
+import Gallery from "../../../components/(public)/gallery"
 
 interface Course {
   id: number

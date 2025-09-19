@@ -5,8 +5,8 @@ import type { Metadata } from "next"
 import { Montserrat } from "next/font/google"
 
 import { Suspense } from "react"
-import { Navigation } from "./components/Navbar"
-import { Footer } from "./components/footer"
+import { Navigation } from "../../components/(public)/Navbar"
+import { Footer } from "../../components/(public)/footer"
 import "./globals.css"
 
 const montserrat = Montserrat({
