@@ -1,5 +1,6 @@
 "use client"
-
+import { Button } from "../../../components/(public)/ui/button"
+import Link from "next/link"
 import { useState, useEffect } from "react"
 import CourseCard from "../../../components/(public)/CourseCard"
 import Gallery from "../../../components/(public)/gallery"
@@ -355,14 +356,15 @@ export default function CoursesPage() {
               première séance vous attend.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <button className="bg-[#9181BC] text-white text-xl px-10 py-4 rounded-full font-medium hover:bg-[#9181BC]/90 transition-all duration-300 font-[family-name:var(--font-montserrat)] text-lg shadow-lg hover:shadow-xl transform hover:scale-105">
-                 Nous contacter
-              </button>
+              <Button asChild className="bg-[#9181BC]  text-white text-xl px-15 py-7 rounded-full font-medium hover:bg-[#9181BC]/90 transition-all duration-300 font-[family-name:var(--font-montserrat)] text-lg shadow-lg hover:shadow-xl transform hover:scale-105">
+                 <Link href="/contact">Nous contacter</Link>
+              </Button>
               
             </div>
           </div>
         </div>
       </div>
     </div>
-  )
+
+              )   
 }
