@@ -27,10 +27,10 @@ const testimonials = [
 export function TestimonialsSection() {
   return (
     <section className="py-20 bg-white">
-      <div className="container mx-auto px-4">
+      <div className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 xl:px-16">
         <div className="text-center mb-16">
-          <h2 className="text-4xl font-bold text-[#9181BC] mb-4">Témoignages</h2>
-          <p className="text-lg text-gray-700 max-w-2xl mx-auto">
+          <h2 className="text-5xl font-bold text-[#9181BC] mb-4">Témoignages</h2>
+          <p className="text-xl text-gray-700 max-w-2xl mx-auto">
             Découvrez ce que nos élèves pensent de leur expérience avec nous
           </p>
         </div>
@@ -43,10 +43,10 @@ export function TestimonialsSection() {
                   <Star key={i} className="w-5 h-5 fill-[#9181BC] text-[#9181BC]" />
                 ))}
               </div>
-              <p className="text-gray-700 mb-6 italic">"{testimonial.content}"</p>
+              <p className="text-gray-700 text-lg mb-6 italic">"{testimonial.content}"</p>
               <div>
                 <h4 className="font-semibold text-[#9181BC]">{testimonial.name}</h4>
-                <p className="text-sm text-gray-600">{testimonial.role}</p>
+                <p className="text-lg text-gray-600">{testimonial.role}</p>
               </div>
             </div>
           ))}

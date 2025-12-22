@@ -1,16 +1,21 @@
 import { Button } from "../ui/button"
 import Link from "next/link"
+import Image from "next/image"
 
 export function HeroSection() {
   return (
     <section className="relative h-screen flex items-center justify-center overflow-hidden">
       {/* Background Image */}
-      <div
-        className="absolute inset-0 bg-cover bg-center bg-no-repeat"
-        style={{
-          backgroundImage: "url(/homehero.jpg)",
-        }}
-      >
+      <div className="absolute inset-0">
+        <Image
+          src="/homehero.jpg"
+          alt="Studio Pilates"
+          fill
+          priority
+          quality={85}
+          className="object-cover"
+          sizes="100vw"
+        />
         <div className="absolute inset-0 bg-black/40"></div>
       </div>
 
@@ -24,8 +29,8 @@ export function HeroSection() {
           Rejoignez notre studio de Pilates et transformez votre bien-être avec nos cours adaptés à tous les niveaux
         </p>
         <div className="flex flex-col sm:flex-row gap-4 justify-center">
-          <Button asChild size="lg" className="bg-[#9181BC] hover:bg-[#7a6ba8] text-white px-8 py-3 text-lg">
-            <Link href="/courses">Découvrir nos cours</Link>
+          <Button asChild size="lg" className="bg-[#9181BC] hover:bg-[#7a6ba8] rounded-full text-white px-8 py-3 text-xl">
+            <Link href="/courses">Découvrez nos cours</Link>
           </Button>
           
         </div>

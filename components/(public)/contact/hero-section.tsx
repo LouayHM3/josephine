@@ -1,14 +1,20 @@
 import { useState, useEffect } from "react"
+import Image from "next/image"
+
 export function HeroSection() {
   return (
-    <section className="relative h-[80vh] flex items-center justify-center overflow-hidden bg-card">
+    <section className="relative h-[80vh] flex items-center justify-center overflow-hidden bg-card mb-16">
       {/* Background Image */}
-      <div
-        className="absolute inset-0 bg-cover bg-center bg-no-repeat"
-        style={{
-          backgroundImage: "url(/contacthero.jpg)",
-        }}
-      >
+      <div className="absolute inset-0">
+        <Image
+          src="/contacthero.jpg"
+          alt="Contact"
+          fill
+          priority
+          quality={85}
+          className="object-cover"
+          sizes="100vw"
+        />
         <div className="absolute inset-0 bg-black/50"></div>
       </div>
 

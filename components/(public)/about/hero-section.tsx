@@ -1,14 +1,19 @@
+import Image from "next/image"
+
 export function HeroSection() {
     return (
       <section className="relative h-[80vh] flex items-center justify-center overflow-hidden">
         {/* Background Image */}
-        <div
-          className="absolute inset-0 bg-cover bg-center bg-no-repeat"
-          style={{
-            backgroundImage: "url(/aproposhero.jpg)",
-          }}
-        >
-          
+        <div className="absolute inset-0">
+          <Image
+            src="/aproposhero.jpg"
+            alt="À propos"
+            fill
+            priority
+            quality={85}
+            className="object-cover"
+            sizes="100vw"
+          />
           <div className="absolute inset-0 bg-black/50"></div>
         </div>
   

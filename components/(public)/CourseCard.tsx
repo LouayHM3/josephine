@@ -2,6 +2,7 @@
 import { ChevronDown, Clock, User, Euro, Star, Calendar } from "lucide-react"
 import { Card, CardContent } from "./ui/card"
 import { Button } from "./ui/button"
+import Image from "next/image"
 
 interface Course {
   id: number
@@ -66,10 +67,13 @@ export default function CourseCard({ course, isExpanded, onClick, cardIndex, tot
           {/* Original card content */}
           <div className={`${isExpanded ? "md:flex-1 w-full" : "w-full"}`} onClick={onClick}>
             <div className="relative aspect-[4/3] overflow-hidden">
-              <img
+              <Image
                 src={course.image || "/placeholder.svg"}
                 alt={course.title}
-                className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                fill
+                className="object-cover transition-transform duration-700 group-hover:scale-110"
+                loading="lazy"
+                sizes="(max-width: 768px) 100vw, (max-width: 1280px) 50vw, 33vw"
               />
               <div className="absolute top-4 right-4">
                 <span

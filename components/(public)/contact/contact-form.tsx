@@ -50,10 +50,10 @@ export function ContactForm() {
   }
 
   return (
-    <div className="bg-card rounded-lg p-8 border border-border">
+    <div className="bg-gradient-to-r from-[#9181BC]/12 via-[#9181BC]/8 to-[#9181BC]/12 rounded-lg p-8 border border-border ">
       <div className="mb-8">
-        <h2 className="text-3xl font-black text-card-foreground mb-4 font-sans">Envoyez-nous un Message</h2>
-        <p className="text-muted-foreground font-sans">
+        <h2 className="text-4xl font-black text-card-foreground mb-4 font-sans">Envoyez-nous un Message</h2>
+        <p className="text-muted-foreground text-lg font-sans">
           Remplissez le formulaire ci-dessous et nous vous répondrons dans les plus brefs délais.
         </p>
       </div>
@@ -62,7 +62,7 @@ export function ContactForm() {
         {/* Name Fields */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
           <div>
-            <label htmlFor="firstName" className="block text-sm font-semibold text-card-foreground mb-2 font-sans">
+            <label htmlFor="firstName" className="block text-lg font-semibold text-card-foreground mb-2 font-sans">
               Prénom *
             </label>
             <Input
@@ -72,12 +72,12 @@ export function ContactForm() {
               required
               value={formData.firstName}
               onChange={handleChange}
-              className="w-full font-sans"
+              className="w-full text-lg font-sans"
               placeholder="Votre prénom"
             />
           </div>
           <div>
-            <label htmlFor="lastName" className="block text-sm font-semibold text-card-foreground mb-2 font-sans">
+            <label htmlFor="lastName" className="block text-lg font-semibold text-card-foreground mb-2 font-sans">
               Nom *
             </label>
             <Input
@@ -87,7 +87,7 @@ export function ContactForm() {
               required
               value={formData.lastName}
               onChange={handleChange}
-              className="w-full font-sans"
+              className="w-full text-lg font-sans"
               placeholder="Votre nom"
             />
           </div>
@@ -96,7 +96,7 @@ export function ContactForm() {
         {/* Email and Phone */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
           <div>
-            <label htmlFor="email" className="block text-sm font-semibold text-card-foreground mb-2 font-sans">
+            <label htmlFor="email" className="block text-lg font-semibold text-card-foreground mb-2 font-sans">
               Email *
             </label>
             <Input
@@ -106,12 +106,12 @@ export function ContactForm() {
               required
               value={formData.email}
               onChange={handleChange}
-              className="w-full font-sans"
+              className="w-full text-lg font-sans"
               placeholder="votre@email"
             />
           </div>
           <div>
-            <label htmlFor="phone" className="block text-sm font-semibold text-card-foreground mb-2 font-sans">
+            <label htmlFor="phone" className="block text-lg font-semibold text-card-foreground mb-2 font-sans">
               Téléphone
             </label>
             <Input
@@ -120,64 +120,64 @@ export function ContactForm() {
               type="tel"
               value={formData.phone}
               onChange={handleChange}
-              className="w-full font-sans"
-              placeholder="01 423 658"
+              className="w-full text-lg font-sans"
+              placeholder="+216 99 923 222"
             />
           </div>
         </div>
 
         {/* Subject */}
         <div>
-          <label htmlFor="subject" className="block text-sm font-semibold text-card-foreground mb-2 font-sans">
+          <label htmlFor="subject" className="block text-lg font-semibold text-card-foreground mb-2 font-sans">
             Sujet *
           </label>
           <Select onValueChange={(value) => handleSelectChange("subject", value)}>
-            <SelectTrigger className="w-full font-sans">
+            <SelectTrigger className="w-full text-lg font-sans">
               <SelectValue placeholder="Choisissez un sujet" />
             </SelectTrigger>
-            <SelectContent>
-              <SelectItem value="trial">Cours d'Essai Gratuit</SelectItem>
-              <SelectItem value="membership">Abonnement</SelectItem>
-              <SelectItem value="private">Séances Privées</SelectItem>
-              <SelectItem value="events">Événements et Ateliers</SelectItem>
-              <SelectItem value="info">Informations Générales</SelectItem>
-              <SelectItem value="other">Autre</SelectItem>
+            <SelectContent className="text-lg">
+              <SelectItem value="trial" className="text-lg">Cours d'Essai Gratuit</SelectItem>
+              <SelectItem value="membership" className="text-lg">Abonnement</SelectItem>
+              <SelectItem value="private" className="text-lg">Séances Privées</SelectItem>
+              <SelectItem value="events" className="text-lg">Événements et Ateliers</SelectItem>
+              <SelectItem value="info" className="text-lg">Informations Générales</SelectItem>
+              <SelectItem value="other" className="text-lg">Autre</SelectItem>
             </SelectContent>
           </Select>
         </div>
 
         {/* Experience */}
         <div>
-          <label htmlFor="experience" className="block text-sm font-semibold text-card-foreground mb-2 font-sans">
+          <label htmlFor="experience" className="block text-lg font-semibold text-card-foreground mb-2 font-sans">
             Votre Expérience en Pilates
           </label>
           <Select onValueChange={(value) => handleSelectChange("experience", value)}>
-            <SelectTrigger className="w-full font-sans">
+            <SelectTrigger className="w-full text-lg font-sans">
               <SelectValue placeholder="Sélectionnez votre niveau" />
             </SelectTrigger>
-            <SelectContent>
-              <SelectItem value="beginner">Débutant - Jamais pratiqué</SelectItem>
-              <SelectItem value="some">Quelques cours - Moins de 6 mois</SelectItem>
-              <SelectItem value="regular">Pratique régulière - 6 mois à 2 ans</SelectItem>
-              <SelectItem value="experienced">Expérimenté - Plus de 2 ans</SelectItem>
-              <SelectItem value="instructor">Instructeur</SelectItem>
+            <SelectContent className="text-lg">
+              <SelectItem value="beginner" className="text-lg">Débutant - Jamais pratiqué</SelectItem>
+              <SelectItem value="some" className="text-lg">Quelques cours - Moins de 6 mois</SelectItem>
+              <SelectItem value="regular" className="text-lg">Pratique régulière - 6 mois à 2 ans</SelectItem>
+              <SelectItem value="experienced" className="text-lg">Expérimenté - Plus de 2 ans</SelectItem>
+              <SelectItem value="instructor" className="text-lg">Instructeur</SelectItem>
             </SelectContent>
           </Select>
         </div>
 
         {/* Message */}
         <div>
-          <label htmlFor="message" className="block text-sm font-semibold text-card-foreground mb-2 font-sans">
+          <label htmlFor="message" className="block text-lg font-semibold text-card-foreground mb-2 font-sans">
             Message *
           </label>
           <Textarea
             id="message"
             name="message"
-            rows={6}
+            rows={4}
             required
             value={formData.message}
             onChange={handleChange}
-            className="w-full font-sans"
+            className="w-full text-lg font-sans placeholder:text-lg"
             placeholder="Parlez-nous de vos objectifs, questions ou besoins spécifiques..."
           />
         </div>
@@ -190,7 +190,7 @@ export function ContactForm() {
               checked={formData.newsletter}
               onCheckedChange={(checked) => handleCheckboxChange("newsletter", checked as boolean)}
             />
-            <label htmlFor="newsletter" className="text-sm text-muted-foreground leading-relaxed font-sans">
+            <label htmlFor="newsletter" className="text-lg text-muted-foreground leading-relaxed font-sans">
               Je souhaite recevoir la newsletter avec les actualités du studio, les nouveaux cours et les événements
               spéciaux
             </label>
@@ -202,19 +202,19 @@ export function ContactForm() {
               onCheckedChange={(checked) => handleCheckboxChange("terms", checked as boolean)}
               required
             />
-            <label htmlFor="terms" className="text-sm text-muted-foreground leading-relaxed font-sans">
+            <label htmlFor="terms" className="text-lg text-muted-foreground leading-relaxed font-sans">
               J'accepte les conditions d'utilisation et la politique de confidentialité *
             </label>
           </div>
         </div>
 
-        <Button type="submit" className="w-full py-3 text-lg font-sans" disabled={!formData.terms}>
+        <Button type="submit" className="w-full py-3 text-2xl font-sans" disabled={!formData.terms}>
           Envoyer le Message
         </Button>
       </form>
 
       <div className="mt-8 p-4 bg-muted rounded-lg">
-        <p className="text-sm text-muted-foreground text-center font-sans">
+        <p className="text-l text-muted-foreground text-center font-sans">
           <strong>Délai de Réponse :</strong> Nous nous engageons à répondre sous 24 heures en semaine. Pour une
           assistance immédiate, n'hésitez pas à nous appeler au +216 99 923 222.
         </p>

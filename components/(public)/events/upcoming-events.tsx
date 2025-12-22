@@ -3,6 +3,7 @@
 import { useState } from "react"
 import { Button } from "../ui/button"
 import { Calendar, Clock, MapPin, Users, Euro, Coins } from "lucide-react"
+import Image from "next/image"
 
 const upcomingEvents = [
   {
@@ -72,7 +73,7 @@ export function UpcomingEvents() {
   }
 
   return (
-    <section className="py-20 bg-white">
+    <section className="py-32 bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
           <h2 className="text-5xl md:text-5xl font-semibold text-[#9181BC] mb-8 font-[family-name:var(--font-montserrat)] tracking-tight will-change-transform">Événements à venir</h2>
@@ -85,11 +86,14 @@ export function UpcomingEvents() {
           {upcomingEvents.map((event) => (
             <div key={event.id} className="bg-gray-50 rounded-lg overflow-hidden hover:shadow-lg transition-shadow">
               <div className="md:flex">
-                <div className="md:w-1/3">
-                  <img
+                <div className="relative md:w-1/3 h-64 md:h-full">
+                  <Image
                     src={event.image || "/placeholder.svg"}
                     alt={event.title}
-                    className="w-full h-64 md:h-full object-cover"
+                    fill
+                    className="object-cover"
+                    loading="lazy"
+                    sizes="(max-width: 768px) 100vw, 33vw"
                   />
                 </div>
                 <div className="md:w-2/3 p-6">
@@ -99,7 +103,7 @@ export function UpcomingEvents() {
                   </div>
 
                   <h3 className="text-2xl font-semibold text-gray-900 mb-3">{event.title}</h3>
-                  <p className="text-gray-600 mb-4">{event.description}</p>
+                  <p className="text-gray-600 text-lg mb-4">{event.description}</p>
 
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
                     <div className="space-y-2">
@@ -133,7 +137,7 @@ export function UpcomingEvents() {
                     <Button
                       onClick={() => handleEventClick(event.id)}
                       variant="outline"
-                      className="border-[#9181BC] text-[#9181BC] hover:bg-[#9181BC] hover:text-white"
+                      className="border-[#9181BC] text-lg text-[#9181BC] hover:bg-[#9181BC] hover:text-white"
                     >
                       {selectedEvent === event.id ? "Masquer les détails" : "Voir les détails"}
                     </Button>
@@ -142,8 +146,8 @@ export function UpcomingEvents() {
 
                   {selectedEvent === event.id && (
                     <div className="mt-6 p-4 bg-white rounded-lg border">
-                      <h4 className="font-semibold text-gray-900 mb-3">Description complète</h4>
-                      <div className="text-gray-600 whitespace-pre-line leading-relaxed">{event.fullDescription}</div>
+                      <h4 className="font-semibold text-lg text-gray-900 mb-3">Description complète</h4>
+                      <div className="text-gray-600 whitespace-pre-line text-lg leading-relaxed">{event.fullDescription}</div>
                     </div>
                   )}
                 </div>

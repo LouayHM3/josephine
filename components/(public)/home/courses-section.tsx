@@ -1,5 +1,7 @@
+"use client"
 import { Button } from "../ui/button"
 import Link from "next/link"
+import Image from "next/image"
 
 const courses = [
   {
@@ -27,11 +29,11 @@ const courses = [
 
 export function CoursesSection() {
   return (
-    <section className="py-20 bg-[#F3E7DA]">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section className="py-20 bg-gray-50">
+      <div className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 xl:px-16">
         <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-semibold text-[#9181BC] mb-6">Nos cours populaires</h2>
-          <p className="text-xl text-gray-600 max-w-3xl mx-auto text-balance">
+          <h2 className="text-7xl md:text-6xl font-semibold text-[#9181BC] mb-6">Nos cours populaires</h2>
+          <p className="text-2xl text-gray-600 max-w-3xl mx-auto text-balance">
             Découvrez notre sélection de cours adaptés à tous les niveaux, du débutant au pratiquant confirmé.
           </p>
         </div>
@@ -40,20 +42,29 @@ export function CoursesSection() {
           {courses.map((course, index) => (
             <div
               key={index}
-              className="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-shadow"
+              className="bg-[#9181BC]/5 rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-shadow"
             >
-              <img src={course.image || "/placeholder.svg"} alt={course.title} className="w-full h-48 object-cover" />
+              <div className="relative w-full h-48">
+                <Image
+                  src={course.image || "/placeholder.svg"}
+                  alt={course.title}
+                  fill
+                  className="object-cover"
+                  loading="lazy"
+                  sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                />
+              </div>
               <div className="p-6">
                 <div className="flex items-center justify-between mb-3">
                   <span className="px-3 py-1 bg-[#9181BC] text-white text-sm rounded-full">{course.level}</span>
-                  <span className="text-gray-500 text-sm">{course.duration}</span>
+                  <span className="text-gray-800 text-sm">{course.duration}</span>
                 </div>
-                <h3 className="text-xl font-semibold text-gray-900 mb-2">{course.title}</h3>
+                <h3 className="text-2xl font-semibold text-gray-900 mb-2">{course.title}</h3>
                 <p className="text-gray-600 mb-4">{course.description}</p>
                 <Button
                   asChild
                   variant="outline"
-                  className="w-full border-[#9181BC] text-[#9181BC] hover:bg-[#9181BC] hover:text-white bg-transparent"
+                  className="w-full border-[#9181BC] text-lg text-[#9181BC] hover:bg-[#9181BC] hover:text-white bg-transparent"
                 >
                   <Link href="/courses">En savoir plus</Link>
                 </Button>
@@ -63,7 +74,7 @@ export function CoursesSection() {
         </div>
 
         <div className="text-center">
-          <Button asChild size="lg" className="bg-[#9181BC] hover:bg-[#7a6ba8] text-white px-8 py-3">
+          <Button asChild size="lg" className="bg-[#9181BC] text-lg hover:bg-[#7a6ba8] rounded-xl text-white px-14 py-6">
             <Link href="/courses">Voir tous nos cours</Link>
           </Button>
         </div>

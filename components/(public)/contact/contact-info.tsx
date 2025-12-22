@@ -7,13 +7,13 @@ export function ContactInfo() {
       {/* Header */}
       <div className="text-center lg:text-left">
         <h2 className="text-3xl font-black text-card-foreground mb-4 font-sans">Informations de Contact</h2>
-        <p className="text-muted-foreground font-sans">
-          Tout ce dont vous avez besoin pour nous joindre et visiter notre studio.
+        <p className="text-muted-foreground text-lg font-sans">
+          Une question sur nos cours ? Envie de réserver une séance d'essai ? N'hésitez pas à nous contacter.
         </p>
       </div>
 
       {/* Contact Details */}
-      <div className="bg-card rounded-lg p-6 border border-border">
+      <div className=" bg-[#9181BC]/8 rounded-lg p-6 border border-border">
         <h3 className="text-xl font-bold text-card-foreground mb-6 font-sans">Nous Contacter</h3>
         <div className="space-y-6">
           <div className="flex items-start space-x-4">
@@ -21,7 +21,7 @@ export function ContactInfo() {
               <MapPin className="h-5 w-5 text-primary flex-shrink-0" />
             </div>
             <div>
-              <h4 className="font-semibold text-card-foreground font-sans">Adresse</h4>
+              <h4 className="font-semibold text-lg text-card-foreground font-sans">Adresse</h4>
               <p className="text-muted-foreground font-sans">
                Ennasr 2, Ariana 
               </p>
@@ -54,7 +54,7 @@ export function ContactInfo() {
       </div>
 
       {/* Studio Hours */}
-      <div className="bg-card rounded-lg p-6 border border-border">
+      <div className="bg-[#9181BC]/8 rounded-lg p-6 border border-border">
         <h3 className="text-xl font-bold text-card-foreground mb-6 flex items-center font-sans">
           <div className="bg-primary/10 p-2 rounded-lg mr-3">
             <Clock className="h-5 w-5 text-primary" />
@@ -78,12 +78,12 @@ export function ContactInfo() {
       </div>
 
       {/* Quick Actions */}
-      <div className="bg-card rounded-lg p-6 border border-border">
+      <div className="bg-[#9181BC]/8 rounded-lg p-6 border border-border">
         <h3 className="text-xl font-bold text-card-foreground mb-6 font-sans">Actions Rapides</h3>
         <div className="space-y-3">
           <Button className="w-full bg-primary hover:bg-primary/90 text-primary-foreground justify-start font-sans">
             <Calendar className="h-4 w-4 mr-2" />
-            Réserver un Cours d'Essai Gratuit
+            Réserver un Cours d'Essai 
           </Button>
           <Button
             variant="outline"
@@ -92,10 +92,7 @@ export function ContactInfo() {
             <Users className="h-4 w-4 mr-2" />
             Voir les Formules d'Abonnement
           </Button>
-          <Button className="w-full bg-secondary hover:bg-secondary/90 text-secondary-foreground justify-start font-sans">
-            <Phone className="h-4 w-4 mr-2" />
-            Appeler Maintenant
-          </Button>
+          
         </div>
       </div>
     </div>

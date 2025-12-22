@@ -3,6 +3,7 @@
 import { useState, useEffect } from "react"
 import CourseCard from "../../../components/(public)/CourseCard"
 import Gallery from "../../../components/(public)/gallery"
+import Image from "next/image"
 
 interface Course {
   id: number
@@ -125,7 +126,16 @@ export default function CoursesPage() {
   const [columns, setColumns] = useState(1)
 
   useEffect(() => {
-    const handleScroll = () => setScrollY(window.scrollY)
+    let ticking = false
+    const handleScroll = () => {
+      if (!ticking) {
+        window.requestAnimationFrame(() => {
+          setScrollY(window.scrollY)
+          ticking = false
+        })
+        ticking = true
+      }
+    }
     const handleResize = () => {
       const width = window.innerWidth
       if (width >= 1280) {
@@ -136,10 +146,13 @@ export default function CoursesPage() {
         setColumns(1)
       }
     }
-    window.addEventListener("scroll", handleScroll)
+    window.addEventListener("scroll", handleScroll, { passive: true })
     handleResize()
-    window.addEventListener("resize", handleResize)
-    return () => window.removeEventListener("scroll", handleScroll)
+    window.addEventListener("resize", handleResize, { passive: true })
+    return () => {
+      window.removeEventListener("scroll", handleScroll)
+      window.removeEventListener("resize", handleResize)
+    }
   }, [])
 
   const handleCardClick = (courseId: number) => {
@@ -175,12 +188,21 @@ export default function CoursesPage() {
       <div className="relative z-10">
         <div className="relative h-[80vh] flex items-center justify-center overflow-hidden">
           <div
-            className="absolute inset-0 bg-cover bg-center bg-no-repeat will-change-transform"
+            className="absolute inset-0 will-change-transform"
             style={{
-              backgroundImage: "url('/heo.jpg')",
               transform: `translate3d(0, ${scrollY * 0.5}px, 0) scale(1.1)`,
             }}
-          />
+          >
+            <Image
+              src="/heo.jpg"
+              alt="Pilates Academy"
+              fill
+              priority
+              quality={85}
+              className="object-cover"
+              sizes="100vw"
+            />
+          </div>
           <div className="absolute inset-0 bg-black/60" />
           <div className="relative z-10 text-center text-white px-4 max-w-4xl mx-auto">
             <h1
@@ -212,12 +234,9 @@ export default function CoursesPage() {
           </div>
         </div>
 
-        <div className="py-24 px-4">
+        <div className="py-30 px-4 ">
           <div className="max-w-4xl mx-auto text-center">
-            <h2
-              className="text-5xl md:text-5xl font-semibold text-[#9181BC] mb-8 font-[family-name:var(--font-montserrat)] tracking-tight will-change-transform"
-              style={{ transform: `translate3d(0, ${scrollY * 0.1}px, 0)` }}
-            >
+            <h2 className="text-5xl md:text-6xl font-semibold text-[#9181BC] mb-10 font-[family-name:var(--font-montserrat)] tracking-tight">
               Nos Cours
 
 
@@ -336,7 +355,7 @@ export default function CoursesPage() {
               première séance vous attend.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <button className="bg-[#9181BC] text-white px-10 py-4 rounded-full font-medium hover:bg-[#9181BC]/90 transition-all duration-300 font-[family-name:var(--font-montserrat)] text-lg shadow-lg hover:shadow-xl transform hover:scale-105">
+              <button className="bg-[#9181BC] text-white text-xl px-10 py-4 rounded-full font-medium hover:bg-[#9181BC]/90 transition-all duration-300 font-[family-name:var(--font-montserrat)] text-lg shadow-lg hover:shadow-xl transform hover:scale-105">
                  Nous contacter
               </button>
               
