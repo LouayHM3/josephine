@@ -123,3 +123,11 @@
     @apply bg-background text-foreground;
   }
 }
+@layer utilities {
+  .z-999 {
+    z-index: 999;
+  }
+  .z-9999 {
+    z-index: 9999;
+  }
+}

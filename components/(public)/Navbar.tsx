@@ -1,6 +1,6 @@
 "use client"
 
-import { useState } from "react"
+import { useState, useEffect } from "react"
 import Link from "next/link"
 import { usePathname } from "next/navigation"
 import { Menu, X } from "lucide-react"
@@ -16,63 +16,95 @@ const navItems = [
 
 export function Navigation() {
   const [isOpen, setIsOpen] = useState(false)
+  const [scrolled, setScrolled] = useState(false)
   const pathname = usePathname()
 
+  useEffect(() => {
+    const handleScroll = () => {
+      setScrolled(window.scrollY > 20)
+    }
+    window.addEventListener("scroll", handleScroll)
+    return () => window.removeEventListener("scroll", handleScroll)
+  }, [])
+
   return (
-    <nav className="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-sm border-b border-gray-200">
-      <div className="max-w-7xl mx-auto px-2 sm:px-4 lg:px-6">
-        <div className="flex justify-between items-center h-16">
-          {/* Logo */}
-          <Link href="/" className="flex items-center space-x-2">
+    <nav
+      className={`fixed top-0 left-0 right-0 z-[9999] transition-all duration-300 ${
+        scrolled
+        ? "bg-[#9181BC]/10 backdrop-blur shadow-full" // ← Transparent sur scroll
+        : "bg-white/80 backdrop-blur-md shadow-md border-b border-gray-200" 
+      }`}
+    >
+      {/* Container compact et centré */}
+      <div className="max-w-4xl  px-1 sm:px-2 lg:px-25">
+        <div className="flex items-center justify-between h-18">
+          {/* Logo + Nom du site - Tout à gauche */}
+          <Link href="/" className="flex items-center space-x-4 flex-shrink-0">
             <img
-            src="/LOGO_Josephine_pilates.png"
-            alt="Josephine Pilates Academy Logo"
-            className="w-22 h-22 object-contain"
-          />
-            <span className="font-semibold text-2xl text-gray-900">Josephine Pilates Academy </span>
+              src="/LOGO_Josephine_pilates.png"
+              alt="Josephine Pilates Academy Logo"
+              className="h-20 w-20 object-contain drop-shadow-xl"
+            />
+            <span className="font-bold text-3xl text-[#9181BC] drop-shadow-2xl tracking-tight hidden md:block">
+              Josephine Pilates Academy
+            </span>
+            <span className="font-bold text-2xl text-[#9181BC] drop-shadow-2xl tracking-tight md:hidden">
+              Josephine Pilates
+            </span>
           </Link>
 
-          {/* Desktop Navigation */}
-          <div className="hidden md:flex items-center space-x-8">
-            {navItems.map((item) => (
-              <Link
-                key={item.name}
-                href={item.href}
-                className={`text-lg font-medium transition-colors hover:text-[#9181BC] ${
-                  pathname === item.href ? "text-[#9181BC] border-b-2 border-[#9181BC] pb-1" : "text-gray-700"
-                }`}
-              >
-                {item.name}
-              </Link>
-            ))}
-            
-          </div>
-
-          {/* Mobile menu button */}
-          <div className="md:hidden">
-            <Button variant="ghost" size="sm" onClick={() => setIsOpen(!isOpen)} className="text-gray-700">
-              {isOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
-            </Button>
-          </div>
-        </div>
-
-        {/* Mobile Navigation */}
-        {isOpen && (
-          <div className="md:hidden">
-            <div className="px-2 pt-2 pb-3 space-y-1 bg-white border-t border-gray-200">
+          {/* Menu Desktop - Tout à droite */}
+          <div className="hidden md:flex px-50 sm:px-2 lg:px-150 flex-shrink-0">
+            <div className="flex items-center space-x-8 lg:space-x-10">
               {navItems.map((item) => (
                 <Link
                   key={item.name}
                   href={item.href}
-                  className={`block px-3 py-2 text-base font-medium transition-colors hover:text-[#9181BC] hover:bg-gray-50 rounded-md ${
-                    pathname === item.href ? "text-[#9181BC] bg-gray-50" : "text-gray-700"
+                  className={`text-xl font-medium transition-all duration-300 hover:text-[#9181BC] ${
+                    pathname === item.href
+                      ? "text-[#9181BC] border-b-2 border-[#9181BC] pb-1"
+                      : scrolled
+                      ? "text-[#9181BC]/90"
+                      : "text-[#9181BC]/90"
+                  }`}
+                >
+                  {item.name}
+                </Link>
+              ))}
+            </div>
+          </div>
+
+          {/* Bouton menu mobile - À droite sur mobile */}
+          <div className="md:hidden flex-shrink-0">
+            <Button
+              variant="ghost"
+              size="lg"
+              onClick={() => setIsOpen(!isOpen)}
+              className={scrolled ? "text-[#9181BC]" : "text-white"}
+            >
+              {isOpen ? <X className="h-8 w-8" /> : <Menu className="h-8 w-8" />}
+            </Button>
+          </div>
+        </div>
+
+        {/* Menu Mobile */}
+        {isOpen && (
+          <div className="md:hidden pb-6">
+            <div className="mx-4 pt-4 space-y-2 bg-white/20 backdrop-blur-xl rounded-b-2xl border border-[#9181BC]/30 shadow-xl">
+              {navItems.map((item) => (
+                <Link
+                  key={item.name}
+                  href={item.href}
+                  className={`block px-6 py-4 text-xl font-medium rounded-xl transition-all text-center ${
+                    pathname === item.href
+                      ? "text-[#9181BC] bg-white/30"
+                      : "text-white hover:text-[#9181BC] hover:bg-white/20"
                   }`}
                   onClick={() => setIsOpen(false)}
                 >
                   {item.name}
                 </Link>
               ))}
-              
             </div>
           </div>
         )}
