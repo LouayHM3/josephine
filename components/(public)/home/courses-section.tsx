@@ -32,8 +32,8 @@ export function CoursesSection() {
     <section className="py-20 bg-gray-50">
       <div className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 xl:px-16">
         <div className="text-center mb-16">
-          <h2 className="text-7xl md:text-6xl font-semibold text-[#9181BC] mb-6">Nos cours populaires</h2>
-          <p className="text-2xl text-gray-600 max-w-3xl mx-auto text-balance">
+          <h2 className="text-4xl md:text-6xl font-bold text-[#9181BC] mb-6">Nos cours populaires</h2>
+          <p className="text-xl text-gray-600 max-w-3xl mx-auto text-balance">
             Découvrez notre sélection de cours adaptés à tous les niveaux, du débutant au pratiquant confirmé.
           </p>
         </div>

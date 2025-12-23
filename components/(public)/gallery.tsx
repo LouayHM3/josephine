@@ -32,10 +32,10 @@ export default function Gallery() {
   return (
     <div className="py-20 overflow-hidden bg-gradient-to-b from-white to-[#F3E7DA]/20">
       <div className="text-center mb-16">
-        <h2 className="text-6xl font-semibold text-[#9181BC] mb-4 font-[family-name:var(--font-montserrat)] tracking-tight">
+        <h2 className="text-4xl md:text-6xl font-semibold text-[#9181BC] mb-4 font-[family-name:var(--font-montserrat)] tracking-tight">
           Notre Studio
         </h2>
-        <p className="text-xl text-gray-700 font-[family-name:var(--font-montserrat)] font-light">
+        <p className="text-lg md:text-xl text-gray-700 font-[family-name:var(--font-montserrat)] font-light">
           Découvrez l&apos;atmosphère sereine de notre espace dédié au bien-être
         </p>
       </div>

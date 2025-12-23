@@ -15,7 +15,7 @@ export function PhilosophySection() {
             />
           </div>
           <div>
-            <h3 className="text-5xl font-bold text-[#9181BC] mb-6">Notre philosophie</h3>
+            <h3 className="text-4xl md:text-5xl font-bold text-[#9181BC] mb-6">Notre philosophie</h3>
             <p className="text-gray-800 text-xl mb-4 leading-relaxed">
               Le Pilates n&apos;est pas seulement un exercice, c&apos;est un art de vivre qui unit le corps et l&apos;esprit. Notre
               approche holistique vous permet de développer force, flexibilité et conscience corporelle.

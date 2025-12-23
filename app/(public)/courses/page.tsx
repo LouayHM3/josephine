@@ -348,7 +348,7 @@ export default function CoursesPage() {
         <div className="bg-gradient-to-r from-[#9181BC]/10 via-[#F3E7DA]/20 to-[#9181BC]/10 py-24 px-6 backdrop-blur-sm relative overflow-hidden">
           <div className="absolute inset-0 bg-[url('/peaceful-pilates-beginner-class-with-mats.jpg')] bg-cover bg-center opacity-5" />
           <div className="max-w-4xl mx-auto text-center relative z-10">
-            <h2 className="text-5xl md:text-6xl font-semibold text-[#9181BC] mb-8 font-[family-name:var(--font-montserrat)] tracking-tight">
+            <h2 className="text-4xl md:text-6xl font-semibold text-[#9181BC] mb-8 font-[family-name:var(--font-montserrat)] tracking-tight">
               Commencez votre parcours
             </h2>
             <p className="text-xl text-gray-700 mb-12 font-[family-name:var(--font-montserrat)] font-light leading-relaxed max-w-2xl mx-auto">

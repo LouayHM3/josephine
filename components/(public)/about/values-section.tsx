@@ -37,7 +37,7 @@ export function ValuesSection() {
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
           {values.map((value, index) => (
-            <div key={index} className="text-center p-6 hover:bg-gray-50 rounded-lg transition-colors">
+            <div key={index} className="text-center p-6 hover:bg-gray-100 rounded-lg transition-colors">
               <div className="w-16 h-16 bg-[#9181BC] rounded-full flex items-center justify-center mx-auto mb-4">
                 <value.icon className="h-8 w-8 text-white" />
               </div>

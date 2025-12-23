@@ -80,7 +80,7 @@ export function Navigation() {
               variant="ghost"
               size="lg"
               onClick={() => setIsOpen(!isOpen)}
-              className={scrolled ? "text-[#9181BC]" : "text-white"}
+              className={scrolled ? "text-[#9181BC]" : "text-[#9181BC]"}
             >
               {isOpen ? <X className="h-8 w-8" /> : <Menu className="h-8 w-8" />}
             </Button>
@@ -98,7 +98,7 @@ export function Navigation() {
                   className={`block px-6 py-4 text-xl font-medium rounded-xl transition-all text-center ${
                     pathname === item.href
                       ? "text-[#9181BC] bg-white/30"
-                      : "text-white hover:text-[#9181BC] hover:bg-white/20"
+                      : "text-[#9181BC] hover:text-[#9181BC] hover:bg-[#9181BC]/50"
                   }`}
                   onClick={() => setIsOpen(false)}
                 >

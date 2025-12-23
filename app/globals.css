@@ -1,0 +1,126 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  /* Updated color tokens to match Pilates studio brand colors */
+  --background: #f3e7da; /* Cream background */
+  --foreground: #1f2937; /* Dark Gray for text */
+  --card: #ffffff; /* White for course cards */
+  --card-foreground: #9181bc; /* Purple for card titles */
+  --popover: #ffffff; /* White for popover details */
+  --popover-foreground: #1f2937; /* Dark Gray for popover text */
+  --primary: #9181bc; /* Purple for primary buttons */
+  --primary-foreground: #ffffff; /* White text on primary buttons */
+  --secondary: #6b4f8a; /* Deep Purple for accents */
+  --secondary-foreground: #ffffff; /* White text on secondary buttons */
+  --muted: #f8fafc; /* Light Gray for muted text */
+  --muted-foreground: #1f2937; /* Dark Gray for muted text */
+  --accent: #ec4899; /* Optional accent color for highlights */
+  --accent-foreground: #ffffff; /* White text on accent elements */
+  --destructive: #be123c; /* Red for any destructive actions */
+  --destructive-foreground: #ffffff; /* White text on destructive actions */
+  --border: #d1d5db; /* Light Gray for borders */
+  --input: #ffffff; /* White for input fields */
+  --ring: #6366f1; /* Blue for focus rings */
+  --chart-1: #9181bc; /* For charts if needed */
+  --chart-2: #f3e7da; /* For charts if needed */
+  --chart-3: #6b4f8a; /* For charts if needed */
+  --chart-4: #f8fafc; /* For charts if needed */
+  --chart-5: #ec4899; /* For charts if needed */
+  --radius: 0.5rem; /* Rounded corners */
+  --sidebar: #ffffff; /* White for sidebar */
+  --sidebar-foreground: #1f2937; /* Dark Gray for sidebar text */
+  --sidebar-primary: #9181bc; /* Purple for sidebar highlights */
+  --sidebar-primary-foreground: #ffffff; /* White text on sidebar primary */
+  --sidebar-accent: #6b4f8a; /* Deep Purple for sidebar accent */
+  --sidebar-accent-foreground: #ffffff; /* White text on sidebar accent */
+  --sidebar-border: #d1d5db; /* Light Gray for sidebar borders */
+  --sidebar-ring: #6366f1; /* Blue for sidebar focus rings */
+}
+
+.dark {
+  --background: #1f2937;
+  --foreground: #f3e7da;
+  --card: #374151;
+  --card-foreground: #f3e7da;
+  --popover: #374151;
+  --popover-foreground: #f3e7da;
+  --primary: #9181bc;
+  --primary-foreground: #ffffff;
+  --secondary: #6b4f8a;
+  --secondary-foreground: #ffffff;
+  --muted: #4b5563;
+  --muted-foreground: #d1d5db;
+  --accent: #ec4899;
+  --accent-foreground: #ffffff;
+  --destructive: #be123c;
+  --destructive-foreground: #ffffff;
+  --border: #4b5563;
+  --input: #374151;
+  --ring: #6366f1;
+  --chart-1: #9181bc;
+  --chart-2: #f3e7da;
+  --chart-3: #6b4f8a;
+  --chart-4: #f8fafc;
+  --chart-5: #ec4899;
+  --sidebar: #1f2937;
+  --sidebar-foreground: #f3e7da;
+  --sidebar-primary: #9181bc;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #6b4f8a;
+  --sidebar-accent-foreground: #ffffff;
+  --sidebar-border: #4b5563;
+  --sidebar-ring: #6366f1;
+}
+
+@theme inline {
+  /* Updated font configuration to use Montserrat */
+  --font-sans: "Montserrat", var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}

@@ -52,7 +52,7 @@ export function ContactForm() {
   return (
     <div className="bg-gradient-to-r from-[#9181BC]/12 via-[#9181BC]/8 to-[#9181BC]/12 rounded-lg p-8 border border-border ">
       <div className="mb-8">
-        <h2 className="text-4xl font-black text-card-foreground mb-4 font-sans">Envoyez-nous un Message</h2>
+        <h2 className="text-3xl md:text-4xl font-black text-card-foreground mb-4 font-sans">Envoyez-nous un Message</h2>
         <p className="text-muted-foreground text-lg font-sans">
           Remplissez le formulaire ci-dessous et nous vous répondrons dans les plus brefs délais.
         </p>

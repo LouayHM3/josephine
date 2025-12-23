@@ -76,7 +76,7 @@ export function UpcomingEvents() {
     <section className="py-32 bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
-          <h2 className="text-5xl md:text-5xl font-semibold text-[#9181BC] mb-8 font-[family-name:var(--font-montserrat)] tracking-tight will-change-transform">Événements à venir</h2>
+          <h2 className="text-4xl md:text-5xl font-semibold text-[#9181BC] mb-8 font-[family-name:var(--font-montserrat)] tracking-tight will-change-transform">Événements à venir</h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto text-balance">
             Découvrez nos prochains ateliers et masterclass pour enrichir votre pratique du Pilates
           </p>
@@ -84,19 +84,19 @@ export function UpcomingEvents() {
 
         <div className="space-y-6">
           {upcomingEvents.map((event) => (
-            <div key={event.id} className="bg-gray-50 rounded-lg overflow-hidden hover:shadow-lg transition-shadow">
-              <div className="md:flex">
-                <div className="relative md:w-1/3 h-64 md:h-full">
+              <div key={event.id} className="bg-gray-50 rounded-lg overflow-hidden hover:shadow-lg transition-shadow">
+                <div className="md:grid md:grid-cols-5 items-stretch">
+                  <div className="relative h-64 md:h-full md:col-span-2">
                   <Image
                     src={event.image || "/placeholder.svg"}
                     alt={event.title}
                     fill
                     className="object-cover"
                     loading="lazy"
-                    sizes="(max-width: 768px) 100vw, 33vw"
+                      sizes="(max-width: 768px) 100vw, 40vw"
                   />
                 </div>
-                <div className="md:w-2/3 p-6">
+                  <div className="p-6 md:col-span-3">
                   <div className="flex flex-wrap items-center gap-2 mb-3">
                     <span className="px-3 py-1 bg-[#9181BC] text-white text-sm rounded-full">{event.category}</span>
                     <span className="px-3 py-1 bg-gray-200 text-gray-700 text-sm rounded-full">{event.level}</span>

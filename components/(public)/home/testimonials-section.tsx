@@ -29,7 +29,7 @@ export function TestimonialsSection() {
     <section className="py-20 bg-white">
       <div className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 xl:px-16">
         <div className="text-center mb-16">
-          <h2 className="text-5xl font-bold text-[#9181BC] mb-4">Témoignages</h2>
+          <h2 className="text-4xl md:text-5xl font-bold text-[#9181BC] mb-4">Témoignages</h2>
           <p className="text-xl text-gray-700 max-w-2xl mx-auto">
             Découvrez ce que nos élèves pensent de leur expérience avec nous
           </p>
