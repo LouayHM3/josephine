@@ -1,18 +1,22 @@
 import type React from "react"
 import type { Metadata } from "next"
-//import { GeistSans } from "geist/font/sans"
-//import { GeistMono } from "geist/font/mono"
-import { Montserrat } from "next/font/google"
+import { Poppins, Playfair_Display } from "next/font/google"
 
 import { Suspense } from "react"
 import { Navigation } from "../../components/(public)/Navbar"
 import { Footer } from "../../components/(public)/footer"
 import "./globals.css"
 
-const montserrat = Montserrat({
+const poppins = Poppins({
   subsets: ["latin"],
-  weight: ["400", "600"],
-  variable: "--font-montserrat",
+  weight: ["300", "400", "500", "600"],
+  variable: "--font-poppins",
+})
+
+const playfair = Playfair_Display({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
+  variable: "--font-playfair",
 })
 
 export const metadata: Metadata = {
@@ -29,13 +33,15 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="fr">
-      <body className={`${montserrat.variable} font-sans bg-white text-gray-900`}>
-        <Navigation />
-        <main className="pt-16">
-          <Suspense fallback={null}>{children}</Suspense>
-        </main>
-        <Footer />
-        
+      <body className={`${poppins.variable} ${playfair.variable} font-sans text-gray-900 antialiased relative`}>
+        <div className="floral-bg" aria-hidden />
+        <div className="relative z-10">
+          <Navigation />
+          <main className="pt-24 md:pt-28">
+            <Suspense fallback={null}>{children}</Suspense>
+          </main>
+          <Footer />
+        </div>
       </body>
     </html>
   )

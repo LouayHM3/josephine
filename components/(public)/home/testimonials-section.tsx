@@ -29,7 +29,7 @@ export function TestimonialsSection() {
     <section className="py-20 bg-white">
       <div className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 xl:px-16">
         <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-bold text-[#9181BC] mb-4">Témoignages</h2>
+          <h2 className="text-4xl md:text-5xl font-bold text-[#b8a9c8] mb-4">Témoignages</h2>
           <p className="text-xl text-gray-700 max-w-2xl mx-auto">
             Découvrez ce que nos élèves pensent de leur expérience avec nous
           </p>
@@ -40,12 +40,12 @@ export function TestimonialsSection() {
             <div key={index} className="bg-white rounded-lg p-8 shadow-lg">
               <div className="flex mb-4">
                 {[...Array(testimonial.rating)].map((_, i) => (
-                  <Star key={i} className="w-5 h-5 fill-[#9181BC] text-[#9181BC]" />
+                  <Star key={i} className="w-5 h-5 fill-[#b8a9c8] text-[#b8a9c8]" />
                 ))}
               </div>
               <p className="text-gray-700 text-lg mb-6 italic">"{testimonial.content}"</p>
               <div>
-                <h4 className="font-semibold text-[#9181BC]">{testimonial.name}</h4>
+                <h4 className="font-semibold text-[#b8a9c8]">{testimonial.name}</h4>
                 <p className="text-lg text-gray-600">{testimonial.role}</p>
               </div>
             </div>

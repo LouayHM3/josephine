@@ -27,7 +27,9 @@ export function EventsSection() {
     <section className="py-20 bg-[#9181BC]/5">
       <div className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 xl:px-16">
         <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-bold text-[#9181BC] mb-6">Événements à venir</h2>
+          <h2 className="text-4xl md:text-5xl font-semibold text-[#9181BC] mb-6 font-serif">
+            Événements à venir
+          </h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto text-balance">
             Participez à nos ateliers spéciaux et masterclass pour enrichir votre pratique du Pilates.
           </p>
@@ -39,7 +41,7 @@ export function EventsSection() {
               <div className="md:grid md:grid-cols-2 items-stretch">
                 <div className="relative h-56 md:h-full">
                   <Image
-                    src={event.image || "/placeholder.svg"}
+                    src={event.image || "/gal1.jpg"}
                     alt={event.title}
                     fill
                     className="object-cover"
@@ -64,7 +66,7 @@ export function EventsSection() {
                       {event.location}
                     </div>
                   </div>
-                  <Button className="bg-[#9181BC] hover:bg-[#7a6ba8] text-white text-lg">
+                  <Button className="bg-[#9181BC] hover:bg-[#9d8bb5] text-white text-lg">
                     <Link href="/contact">S&apos;inscrire</Link>
                   </Button>
                 </div>

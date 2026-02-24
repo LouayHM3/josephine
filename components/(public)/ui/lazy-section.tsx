@@ -8,7 +8,7 @@ interface LazySectionProps {
   threshold?: number
 }
 
-export function LazySection({ children, className = "", threshold = 0.1 }: LazySectionProps) {
+export function LazySection({ children, className = "", threshold = 0.08 }: LazySectionProps) {
   const [isVisible, setIsVisible] = useState(false)
   const ref = useRef<HTMLDivElement>(null)
 
@@ -20,7 +20,7 @@ export function LazySection({ children, className = "", threshold = 0.1 }: LazyS
           observer.disconnect()
         }
       },
-      { threshold }
+      { threshold, rootMargin: "0px 0px -40px 0px" }
     )
 
     if (ref.current) {
@@ -31,8 +31,11 @@ export function LazySection({ children, className = "", threshold = 0.1 }: LazyS
   }, [threshold])
 
   return (
-    <div ref={ref} className={className}>
-      {isVisible ? children : <div className="min-h-[400px]" />}
+    <div
+      ref={ref}
+      className={`section-animate ${isVisible ? "section-in-view" : ""} ${className}`.trim()}
+    >
+      {children}
     </div>
   )
 }

@@ -5,7 +5,7 @@ export function AboutSection() {
     <section className="py-20 bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
-          <h2 className="text-5xl md:text-6xl font-semibold text-[#9181BC] mb-6">Pourquoi choisir notre studio ?</h2>
+          <h2 className="text-5xl md:text-6xl font-semibold text-[#b8a9c8] mb-6">Pourquoi choisir notre studio ?</h2>
           <p className="text-2xl text-gray-500 max-w-5xl mx-auto text-balance mb-10">
             Depuis plus de .. ans, nous accompagnons nos élèves dans leur quête de bien-être et d&apos;harmonie corporelle à
             travers la pratique du Pilates.
@@ -17,7 +17,7 @@ export function AboutSection() {
             <div className="w-16 h-16 bg-[#E8DACA] rounded-full flex items-center justify-center mx-auto mb-4">
               <Heart className="h-8 w-8 text-white" />
             </div>
-            <h3 className="text-2xl font-semibold text-[#9181BC] mb-3">Passion & Expertise</h3>
+            <h3 className="text-2xl font-semibold text-[#b8a9c8] mb-3">Passion & Expertise</h3>
             <p className="text-gray-800 text-xl">
               Nos instructeurs certifiés vous guident avec passion et expertise pour une pratique sécurisée et efficace.
             </p>
@@ -27,7 +27,7 @@ export function AboutSection() {
             <div className="w-16 h-16 bg-[#E8DACA] rounded-full flex items-center justify-center mx-auto mb-4">
               <Users className="h-8 w-8 text-white" />
             </div>
-            <h3 className="text-2xl font-semibold text-[#9181BC] mb-3">Communauté Bienveillante</h3>
+            <h3 className="text-2xl font-semibold text-[#b8a9c8] mb-3">Communauté Bienveillante</h3>
             <p className="text-gray-800 text-xl">
               Rejoignez une communauté chaleureuse où chacun progresse à son rythme dans un environnement bienveillant.
             </p>
@@ -37,7 +37,7 @@ export function AboutSection() {
             <div className="w-16 h-16 bg-[#E8DACA] rounded-full flex items-center justify-center mx-auto mb-4">
               <Award className="h-8 w-8 text-white" />
             </div>
-            <h3 className="text-2xl font-semibold text-[#9181BC] mb-3">Équipement Premium</h3>
+            <h3 className="text-2xl font-semibold text-[#b8a9c8] mb-3">Équipement Premium</h3>
             <p className="text-gray-800 text-xl">
               Studio équipé des derniers appareils Pilates pour une expérience optimale et des résultats visibles.
             </p>

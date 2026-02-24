@@ -4,7 +4,7 @@ import Link from "next/link"
 import { useState, useEffect } from "react"
 import CourseCard from "../../../components/(public)/CourseCard"
 import Gallery from "../../../components/(public)/gallery"
-import Image from "next/image"
+import { AnimatedPage } from "../../../components/(public)/ui/animated-page"
 
 interface Course {
   id: number
@@ -161,6 +161,7 @@ export default function CoursesPage() {
   }
 
   return (
+    <AnimatedPage>
     <div className="min-h-screen bg-gradient-to-br from-[#F3E7DA] via-white to-[#F3E7DA]/30 relative overflow-hidden">
       <div
         className="absolute inset-0 opacity-20 will-change-transform"
@@ -194,14 +195,11 @@ export default function CoursesPage() {
               transform: `translate3d(0, ${scrollY * 0.5}px, 0) scale(1.1)`,
             }}
           >
-            <Image
-              src="/heo.jpg"
+            <img
+              src="/course1.jpg"
               alt="Pilates Academy"
-              fill
-              priority
-              quality={85}
-              className="object-cover"
-              sizes="100vw"
+              className="h-full w-full object-cover"
+              loading="eager"
             />
           </div>
           <div className="absolute inset-0 bg-black/60" />
@@ -346,7 +344,7 @@ export default function CoursesPage() {
         <Gallery />
 
         <div className="bg-gradient-to-r from-[#9181BC]/10 via-[#F3E7DA]/20 to-[#9181BC]/10 py-24 px-6 backdrop-blur-sm relative overflow-hidden">
-          <div className="absolute inset-0 bg-[url('/peaceful-pilates-beginner-class-with-mats.jpg')] bg-cover bg-center opacity-5" />
+          <div className="absolute inset-0 bg-[url('/gal4.jpg')] bg-cover bg-center opacity-5" />
           <div className="max-w-4xl mx-auto text-center relative z-10">
             <h2 className="text-4xl md:text-6xl font-semibold text-[#9181BC] mb-8 font-[family-name:var(--font-montserrat)] tracking-tight">
               Commencez votre parcours
@@ -365,6 +363,6 @@ export default function CoursesPage() {
         </div>
       </div>
     </div>
-
-              )   
+    </AnimatedPage>
+  )
 }

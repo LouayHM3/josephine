@@ -73,10 +73,12 @@ export function UpcomingEvents() {
   }
 
   return (
-    <section className="py-32 bg-white">
+    <section className="py-32 bg-white/80">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-semibold text-[#9181BC] mb-8 font-[family-name:var(--font-montserrat)] tracking-tight will-change-transform">Événements à venir</h2>
+          <h2 className="text-4xl md:text-5xl font-semibold text-[#b8a9c8] mb-8 font-serif tracking-tight animate-float-up">
+            Événements à venir
+          </h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto text-balance">
             Découvrez nos prochains ateliers et masterclass pour enrichir votre pratique du Pilates
           </p>
@@ -88,7 +90,7 @@ export function UpcomingEvents() {
                 <div className="md:grid md:grid-cols-5 items-stretch">
                   <div className="relative h-64 md:h-full md:col-span-2">
                   <Image
-                    src={event.image || "/placeholder.svg"}
+                    src={event.image || "/evnt1.jpg"}
                     alt={event.title}
                     fill
                     className="object-cover"
@@ -98,7 +100,7 @@ export function UpcomingEvents() {
                 </div>
                   <div className="p-6 md:col-span-3">
                   <div className="flex flex-wrap items-center gap-2 mb-3">
-                    <span className="px-3 py-1 bg-[#9181BC] text-white text-sm rounded-full">{event.category}</span>
+                    <span className="px-3 py-1 bg-[#b8a9c8] text-white text-sm rounded-full">{event.category}</span>
                     <span className="px-3 py-1 bg-gray-200 text-gray-700 text-sm rounded-full">{event.level}</span>
                   </div>
 
@@ -108,25 +110,25 @@ export function UpcomingEvents() {
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
                     <div className="space-y-2">
                       <div className="flex items-center text-gray-600 text-sm">
-                        <Calendar className="h-4 w-4 mr-2 text-[#9181BC]" />
+                        <Calendar className="h-4 w-4 mr-2 text-[#b8a9c8]" />
                         {event.date}
                       </div>
                       <div className="flex items-center text-gray-600 text-sm">
-                        <Clock className="h-4 w-4 mr-2 text-[#9181BC]" />
+                        <Clock className="h-4 w-4 mr-2 text-[#b8a9c8]" />
                         {event.time} ({event.duration})
                       </div>
                       <div className="flex items-center text-gray-600 text-sm">
-                        <MapPin className="h-4 w-4 mr-2 text-[#9181BC]" />
+                        <MapPin className="h-4 w-4 mr-2 text-[#b8a9c8]" />
                         {event.location}
                       </div>
                     </div>
                     <div className="space-y-2">
                       <div className="flex items-center text-gray-600 text-sm">
-                        <Users className="h-4 w-4 mr-2 text-[#9181BC]" />
+                        <Users className="h-4 w-4 mr-2 text-[#b8a9c8]" />
                         {event.currentParticipants}/{event.maxParticipants} participants
                       </div>
                       <div className="flex items-center text-gray-600 text-sm">
-                        <Coins className="h-4 w-4 mr-2 text-[#9181BC]" />
+                        <Coins className="h-4 w-4 mr-2 text-[#b8a9c8]" />
                         {event.price}DT
                       </div>
                       <div className="text-sm text-gray-600">Instructeur: {event.instructor}</div>
@@ -137,7 +139,7 @@ export function UpcomingEvents() {
                     <Button
                       onClick={() => handleEventClick(event.id)}
                       variant="outline"
-                      className="border-[#9181BC] text-lg text-[#9181BC] hover:bg-[#9181BC] hover:text-white"
+                      className="border-[#b8a9c8] text-lg text-[#b8a9c8] hover:bg-[#b8a9c8] hover:text-white"
                     >
                       {selectedEvent === event.id ? "Masquer les détails" : "Voir les détails"}
                     </Button>

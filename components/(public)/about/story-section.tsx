@@ -4,7 +4,7 @@ export function StorySection() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <div>
-              <h2 className="text-5xl font-semibold text-[#9181BC] mb-6">Notre histoire</h2>
+              <h2 className="text-5xl font-semibold text-[#b8a9c8] mb-6">Notre histoire</h2>
               <p className="text-gray-600 mb-6 text-xl leading-relaxed">
                 Fondé en .. par .., passionnée de mouvement et de bien-être, notre studio est né d'une vision
                 simple : rendre le Pilates accessible à tous, dans un environnement bienveillant et professionnel.
@@ -25,11 +25,11 @@ export function StorySection() {
               />
               <div className="grid grid-cols-2 gap-4">
                 <div className="text-center p-4 bg-[#F3E7DA]/80 rounded-lg">
-                  <div className="text-4xl font-bold text-[#9181BC]">20..</div>
+                  <div className="text-4xl font-bold text-[#b8a9c8]">20..</div>
                   <div className="text-xl text-gray-600">Année de création</div>
                 </div>
                 <div className="text-center p-4 bg-[#F3E7DA]/80 rounded-lg">
-                  <div className="text-4xl font-bold text-[#9181BC]">...+</div>
+                  <div className="text-4xl font-bold text-[#b8a9c8]">...+</div>
                   <div className="text-xl text-gray-600">Élèves accompagnés</div>
                 </div>
               </div>

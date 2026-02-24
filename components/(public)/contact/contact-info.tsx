@@ -13,7 +13,7 @@ export function ContactInfo() {
       </div>
 
       {/* Contact Details */}
-      <div className=" bg-[#9181BC]/8 rounded-lg p-6 border border-border">
+      <div className=" bg-[#b8a9c8]/8 rounded-lg p-6 border border-border">
         <h3 className="text-xl font-bold text-card-foreground mb-6 font-sans">Nous Contacter</h3>
         <div className="space-y-6">
           <div className="flex items-start space-x-4">
@@ -54,7 +54,7 @@ export function ContactInfo() {
       </div>
 
       {/* Studio Hours */}
-      <div className="bg-[#9181BC]/8 rounded-lg p-6 border border-border">
+      <div className="bg-[#b8a9c8]/8 rounded-lg p-6 border border-border">
         <h3 className="text-xl font-bold text-card-foreground mb-6 flex items-center font-sans">
           <div className="bg-primary/10 p-2 rounded-lg mr-3">
             <Clock className="h-5 w-5 text-primary" />
@@ -78,7 +78,7 @@ export function ContactInfo() {
       </div>
 
       {/* Quick Actions */}
-      <div className="bg-[#9181BC]/8 rounded-lg p-6 border border-border">
+      <div className="bg-[#b8a9c8]/8 rounded-lg p-6 border border-border">
         <h3 className="text-xl font-bold text-card-foreground mb-6 font-sans">Actions Rapides</h3>
         <div className="space-y-3">
           <Button className="w-full bg-primary hover:bg-primary/90 text-primary-foreground justify-start font-sans">
